@@ -3,3 +3,6 @@ Russia
 china
 Thailand
 Japan
+Nepal
+Poland
+Germany
